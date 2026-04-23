@@ -123,8 +123,10 @@ Command-line interface:
 
 ```
 .
-├── fetch_url.py           # Main CLI script
-├── SKILL.md               # Agent skill definition
+├── smart_web_fetch/           # Skill directory (name matches SKILL.md frontmatter)
+│   ├── SKILL.md               # Agent skill definition (required)
+│   └── scripts/
+│       └── fetch_url.py       # Main CLI script
 ├── tests/
 │   ├── test_cache_manager.py
 │   ├── test_html_converter.py
@@ -133,10 +135,9 @@ Command-line interface:
 │       ├── simple.html
 │       ├── complex.html
 │       └── table.html
-├── pyproject.toml         # uv project configuration
-└── docs/
-    └── plans/
-        └── 2025-03-07-smart-web-fetch-design.md
+├── pyproject.toml             # uv project configuration
+└── design/
+    └── 2025-03-07-smart-web-fetch-design.md
 ```
 
 ## 6. Dependencies
